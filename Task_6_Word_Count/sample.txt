@@ -1,0 +1,5 @@
+Python is a popular programming language.
+Python is easy to learn.
+Python is used in artificial intelligence.
+Learning Python helps in software development.
+Python is useful for beginners.
